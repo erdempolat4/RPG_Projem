@@ -1,0 +1,4 @@
+__pycache__/
+venv/
+.venv/
+oyun_kayit.db
